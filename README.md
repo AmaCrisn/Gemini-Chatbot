@@ -9,5 +9,3 @@ It is a simple chatbot application designed to demonstrate basic implementation 
 - Simple chat interface  
 - Handles basic text inputs and responses  
 - Easy to extend with more logic or APIs  
-
----
